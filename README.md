@@ -1,3 +1,6 @@
+#Data Base
+<img width="607" height="370" alt="DataBade" src="https://github.com/user-attachments/assets/955e2e9d-2b32-44a5-856c-55686e196468" />
+
 # Laravel Sistem Operasi Perpustakaan
 
 Project website **Sistem Operasi Perpustakaan** yang dibuat menggunakan framework **Laravel**.
@@ -89,7 +92,7 @@ storage
 
 ## 👤 Author
 
-**Alfan**
+**Alfan9393**
 
 ---
 
